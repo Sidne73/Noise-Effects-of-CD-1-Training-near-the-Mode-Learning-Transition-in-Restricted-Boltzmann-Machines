@@ -1,0 +1,12 @@
+# outputs of reproduce.py (regenerated on demand)
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/

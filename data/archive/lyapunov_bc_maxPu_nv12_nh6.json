@@ -1,0 +1,22 @@
+{
+ "B1": {
+  "max_final_Pu": 0.06493299605439568,
+  "max_abs_gamma_diff_vs_archive": 0.0
+ },
+ "B2": {
+  "max_final_Pu": 0.3139122956702132,
+  "max_abs_gamma_diff_vs_archive": 0.0
+ },
+ "B4": {
+  "max_final_Pu": 0.008658863787944891,
+  "max_abs_gamma_diff_vs_archive": 0.0
+ },
+ "B8": {
+  "max_final_Pu": 0.04060700312690795,
+  "max_abs_gamma_diff_vs_archive": 0.0
+ },
+ "B16": {
+  "max_final_Pu": 0.02013786004937897,
+  "max_abs_gamma_diff_vs_archive": 0.0
+ }
+}

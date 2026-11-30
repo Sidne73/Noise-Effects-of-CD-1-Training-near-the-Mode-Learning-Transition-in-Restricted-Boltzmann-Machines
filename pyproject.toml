@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cd1noise"
+version = "1.0.0"
+description = "Code and data for 'Noise Effects of CD-1 Training near the Mode-Learning Transition in Restricted Boltzmann Machines'"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Sidney Natzuka Junior" }]
+requires-python = ">=3.11"
+keywords = ["restricted Boltzmann machine", "contrastive divergence", "learning dynamics",
+            "stochastic processes", "phase transitions in learning"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+# Figures, numbers and checks need only these; the simulations also need PyTorch.
+dependencies = ["numpy>=2.0", "scipy>=1.11", "matplotlib>=3.10.3"]
+
+[project.optional-dependencies]
+simulate = ["torch>=2.1"]
+dataframe = ["pandas>=2.0"]
+test = ["pytest>=7", "torch>=2.1"]
+
+[project.scripts]
+cd1noise = "cd1noise.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

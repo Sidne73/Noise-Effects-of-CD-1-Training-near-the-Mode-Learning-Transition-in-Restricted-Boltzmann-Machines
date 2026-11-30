@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: >-
+  If you use this code or data, please cite the article below and this software.
+title: >-
+  cd1noise: code and data for "Noise Effects of CD-1 Training near the
+  Mode-Learning Transition in Restricted Boltzmann Machines"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Natzuka Junior
+    given-names: Sidney
+    orcid: "https://orcid.org/0009-0003-4756-6108"
+    affiliation: "Instituto de Física Teórica, Universidade Estadual Paulista (UNESP)"
+keywords:
+  - restricted Boltzmann machine
+  - contrastive divergence
+  - learning dynamics
+  - stochastic processes
+  - phase transitions in learning
+abstract: >-
+  Code and archived simulation data for "Noise Effects of CD-1 Training near the
+  Mode-Learning Transition in Restricted Boltzmann Machines". The archive workflow
+  renders all nineteen manuscript figures and produces a numerical report on a CPU.
+  The package provides exact enumeration, numerical checks, and PyTorch simulations
+  of the all-sampled, negative-expected, and both-expected CD-1 estimators.
+preferred-citation:
+  type: article
+  title: "Noise Effects of CD-1 Training near the Mode-Learning Transition in Restricted Boltzmann Machines"
+  authors:
+    - family-names: Natzuka Junior
+      given-names: Sidney
+      orcid: "https://orcid.org/0009-0003-4756-6108"
+  year: 2026

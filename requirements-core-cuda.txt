@@ -1,0 +1,5 @@
+# Core simulation recipe for Python 3.11.9 and the reference CUDA 12.1 environment.
+# Install the separate torch==2.5.1 CUDA 12.1 wheel using the README command.
+# SciPy is a compatible pin. Its original core-run version was not recorded.
+numpy==2.4.6
+scipy==1.17.1
